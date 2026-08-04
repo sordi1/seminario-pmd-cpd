@@ -1,0 +1,745 @@
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\Catcher.java:113:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:67:	UnusedPrivateField:	Avoid unused private fields such as 'WELCOMED'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:118:	CyclomaticComplexity:	The method 'doPost(HttpServletRequest, HttpServletResponse)' has a cyclomatic complexity of 14.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:194:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:202:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:210:	UnusedFormalParameter:	Avoid unused method parameters such as 'webSession'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:276:	CyclomaticComplexity:	The method 'makeScreen(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\HammerHead.java:385:	UnusedAssignment:	The initializer for variable 'session' is never used (overwritten on lines 389 and 394)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\LessonSource.java:102:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\LessonSource.java:108:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\application\WebGoatServletListener.java:39:	CloseResource:	Ensure that resources like this InputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:70:	CyclomaticComplexity:	The class 'AbstractLesson' has a total cyclomatic complexity of 89 (highest 15).
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:93:	UnusedAssignment:	The field initializer for 'id' is never used (overwritten on line 124)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:211:	CyclomaticComplexity:	The method 'getFileMethod(BufferedReader, String, boolean)' has a cyclomatic complexity of 15.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:252:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:295:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:390:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:449:	UnusedAssignment:	The initializer for variable 'html' is never used (overwritten on line 456)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:464:	UnusedAssignment:	The initializer for variable 'source' is never used (overwritten on line 497)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:465:	UnusedAssignment:	The initializer for variable 'src' is never used (overwritten on lines 470 and 480)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:478:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:521:	UnusedAssignment:	The initializer for variable 'src' is never used (overwritten on lines 525 and 528)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:526:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:621:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:623:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:630:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:700:	CloseResource:	Ensure that resources like this BufferedReader object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AbstractLesson.java:708:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\AccessControlMatrix.java:126:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:136:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:137:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:148:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:152:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:170:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:171:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BackDoors.java:180:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BasicAuthentication.java:80:	CyclomaticComplexity:	The method 'doStage1(WebSession)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BasicAuthentication.java:84:	UnusedAssignment:	The initializer for variable 'headerName' is never used (overwritten on line 88)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BasicAuthentication.java:85:	UnusedAssignment:	The initializer for variable 'headerValue' is never used (overwritten on line 89)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BasicAuthentication.java:138:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BasicAuthentication.java:214:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:76:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:100:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:102:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:112:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:114:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:130:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindNumericSqlInjection.java:267:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:103:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:132:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:178:	CloseResource:	Ensure that resources like this OutputStreamWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:183:	CloseResource:	Ensure that resources like this BufferedReader object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:184:	UnusedLocalVariable:	Avoid unused local variables such as 'line'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:185:	EmptyControlStatement:	Empty while statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:185:	UnusedAssignment:	The value assigned to variable 'line' is never used (reassigned every iteration)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:190:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:190:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:228:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:232:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:232:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:282:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:289:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:376:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:378:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:380:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindScript.java:382:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:76:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:100:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:102:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:112:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:114:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:135:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BlindStringSqlInjection.java:316:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BypassHtmlFieldRestrictions.java:55:	UnusedPrivateField:	Avoid unused private fields such as 'USERID'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BypassHtmlFieldRestrictions.java:57:	UnusedPrivateField:	Avoid unused private fields such as 'userid'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BypassHtmlFieldRestrictions.java:66:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BypassHtmlFieldRestrictions.java:131:	UnusedLocalVariable:	Avoid unused local variables such as 'submittedradio'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\BypassHtmlFieldRestrictions.java:241:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:74:	UnusedPrivateField:	Avoid unused private fields such as 'STANDARD_QUERY'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:94:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:98:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:107:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:223:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:231:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:235:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:241:	UnusedAssignment:	The updated value of variable 'i' is never used
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:250:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:282:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:285:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:290:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CSRF.java:320:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:207:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:209:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:226:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:274:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:350:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:383:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:418:	CloseResource:	Ensure that resources like this FileWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:423:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:499:	EmptyControlStatement:	Empty if statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:596:	CloseResource:	Ensure that resources like this DatagramSocket object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:600:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:624:	CyclomaticComplexity:	The method 'getNetstatResults(WebSession)' has a cyclomatic complexity of 13.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:651:	UnusedAssignment:	The initializer for variable 'er' is never used (overwritten on lines 655 and 660)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:736:	CloseResource:	Ensure that resources like this OutputStreamWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Challenge2Screen.java:738:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:116:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:135:	UnusedAssignment:	The initializer for variable 'answerString' is never used (overwritten on line 140)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:142:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:215:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:253:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:421:	UnusedAssignment:	The initializer for variable 's' is never used (overwritten on line 423)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:427:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideFiltering\ClientSideFiltering.java:437:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideValidation.java:116:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideValidation.java:158:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ClientSideValidation.java:178:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CommandInjection.java:64:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 26.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CommandInjection.java:134:	UnusedAssignment:	The initializer for variable 'fileData' is never used (overwritten on lines 142 and 150)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CommandInjection.java:168:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ConcurrencyCart.java:88:	UnusedAssignment:	The initializer for variable 'ec' is never used (overwritten on lines 97, 101, 135 and 141)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ConcurrencyCart.java:294:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ConcurrencyCart.java:410:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ConcurrencyCart.java:532:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\CrossSiteScripting.java:104:	UnusedAssignment:	The initializer for variable 'solutionFileName' is never used (overwritten on line 106)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\CrossSiteScripting.java:113:	UnusedAssignment:	The initializer for variable 'src' is never used (overwritten on lines 118 and 123)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\CrossSiteScripting.java:233:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\CrossSiteScripting.java:237:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 240 and 244)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\CrossSiteScripting.java:285:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:84:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:87:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:108:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:128:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:131:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\EditProfile.java:152:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:60:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 14.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:67:	UnusedAssignment:	The initializer for variable 'searchName' is never used (overwritten on line 70)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:72:	UnusedAssignment:	The initializer for variable 'employee' is never used (overwritten on line 74)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:152:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:156:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:183:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\FindProfile.java:199:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:70:	UnusedAssignment:	The initializer for variable 'employee' is never used (overwritten on line 73)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:194:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:218:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:236:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:260:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:279:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:302:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:321:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:344:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:372:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\UpdateProfile.java:374:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:60:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on lines 64 and 68)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:95:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:97:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:119:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:143:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:145:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:167:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:176:	CyclomaticComplexity:	The method 'updateLessonStatus(WebSession, Employee)' has a cyclomatic complexity of 13.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CrossSiteScripting\ViewProfile.java:183:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\CsrfTokenByPass.java:74:	UnusedLocalVariable:	Avoid unused local variables such as 'passedInTokenString'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\DBCrossSiteScripting.java:155:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\DBCrossSiteScripting.java:159:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 162 and 166)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\DBCrossSiteScripting.java:207:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:60:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 13.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:148:	CloseResource:	Ensure that resources like this CallableStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:178:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:201:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:213:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBCrossSiteScripting\UpdateProfile.java:215:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\DBSQLInjection.java:157:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\DBSQLInjection.java:161:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 164 and 168)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\DBSQLInjection.java:208:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:68:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on line 71)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:128:	CloseResource:	Ensure that resources like this CallableStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:165:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:175:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:199:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:201:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DBSQLInjection\Login.java:217:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMInjection.java:75:	CloseResource:	Ensure that resources like this PrintWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMInjection.java:83:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMXSS.java:154:	UnusedAssignment:	The initializer for variable 'attackString' is never used (overwritten on line 168)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMXSS.java:178:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMXSS.java:291:	UnusedAssignment:	The initializer for variable 's' is never used (overwritten on line 293)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMXSS.java:297:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOMXSS.java:307:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:77:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:83:	UnusedAssignment:	The initializer for variable 'username' is never used (overwritten on line 85)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:84:	UnusedAssignment:	The initializer for variable 'password' is never used (overwritten on line 86)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:96:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:104:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:106:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:156:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DOS_Login.java:164:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DangerousEval.java:75:	UnusedLocalVariable:	Avoid unused local variables such as 'pattern1'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DangerousEval.java:81:	UnusedLocalVariable:	Avoid unused local variables such as 'param1'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DangerousEval.java:84:	UnusedAssignment:	The initializer for variable 'quantity' is never used (overwritten on line 111)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DangerousEval.java:85:	UnusedAssignment:	The initializer for variable 'total' is never used (overwritten on line 112)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\DangerousEval.java:194:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:288:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:340:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:385:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:586:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:708:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:731:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:750:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:769:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:793:	UnusedAssignment:	The initializer for variable 'inputChars' is never used (overwritten on line 797)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Encoding.java:823:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\FailOpenAuthentication.java:57:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 14.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\FailOpenAuthentication.java:86:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\FailOpenAuthentication.java:118:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ForgotPassword.java:227:	UnusedAssignment:	The initializer for variable 'username' is never used (overwritten on line 260)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ForgotPassword.java:228:	UnusedAssignment:	The initializer for variable 'color' is never used (overwritten on line 230)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:63:	EmptyControlStatement:	Empty if statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:112:	UnusedAssignment:	The initializer for variable 'value' is never used (overwritten on line 125)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:143:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:172:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:196:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:198:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:205:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:227:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:250:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:252:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:268:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:290:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:294:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DefaultLessonAction.java:301:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DeleteProfile.java:96:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\DeleteProfile.java:104:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\EditProfile.java:82:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\EditProfile.java:85:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\EditProfile.java:106:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\FindProfile.java:101:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\FindProfile.java:121:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\FindProfile.java:125:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\FindProfile.java:152:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\GoatHillsFinancial.java:181:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\GoatHillsFinancial.java:185:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 188 and 192)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\GoatHillsFinancial.java:242:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ListStaff.java:85:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ListStaff.java:87:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ListStaff.java:104:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:63:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on line 66)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:125:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:127:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:140:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:164:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:166:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\Login.java:182:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:125:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:149:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:161:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:163:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:183:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\UpdateProfile.java:206:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ViewProfile.java:57:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on lines 61 and 65)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ViewProfile.java:92:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ViewProfile.java:94:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\GoatHillsFinancial\ViewProfile.java:115:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HiddenFieldTampering.java:100:	UnusedAssignment:	The initializer for variable 'price' is never used (overwritten on lines 104 and 110)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HiddenFieldTampering.java:107:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HtmlClues.java:117:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpBasics.java:72:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:108:	UnusedAssignment:	The initializer for variable 'action' is never used (overwritten on line 112)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:109:	UnusedAssignment:	The initializer for variable 'http' is never used (overwritten on line 111)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:141:	EmptyControlStatement:	Empty else statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:149:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:183:	UnusedAssignment:	The initializer for variable 'buffer' is never used (overwritten on line 190)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:184:	UnusedAssignment:	The initializer for variable 'md' is never used (overwritten on line 189)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:196:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:243:	UnusedAssignment:	The initializer for variable 'r' is never used (overwritten on lines 272 and 276)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:245:	UnusedAssignment:	The initializer for variable 't' is never used (overwritten on line 253)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:246:	UnusedAssignment:	The initializer for variable 'tr' is never used (overwritten on line 256)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:247:	UnusedAssignment:	The initializer for variable 'f' is never used (overwritten on line 251)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:445:	CyclomaticComplexity:	The method 'getBrowserType(WebSession)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpOnly.java:447:	UnusedAssignment:	The initializer for variable 'offset' is never used (overwritten on lines 457 and 485)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpSplitting.java:77:	UnusedAssignment:	The initializer for variable 'lang' is never used (overwritten on line 82)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpSplitting.java:115:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpSplitting.java:141:	UnusedAssignment:	The initializer for variable 'lang' is never used (overwritten on line 153)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\HttpSplitting.java:202:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:115:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:220:	UnusedAssignment:	The initializer for variable 'instructions' is never used (overwritten on line 221)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:252:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:257:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:265:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:276:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:315:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:329:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:443:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:451:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\InsecureLogin.java:462:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\JSONInjection.java:79:	CloseResource:	Ensure that resources like this PrintWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\JSONInjection.java:85:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\JavaScriptValidation.java:64:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\JavaScriptValidation.java:213:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:81:	CloseResource:	Ensure that resources like this BufferedReader object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:82:	UnusedAssignment:	The initializer for variable 'line' is never used (overwritten on line 83)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:87:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:162:	CloseResource:	Ensure that resources like this BufferedReader object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:163:	UnusedAssignment:	The initializer for variable 'line' is never used (overwritten on line 165)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:179:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LessonAdapter.java:179:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\LogSpoofing.java:68:	UnusedAssignment:	The initializer for variable 'inputUsername' is never used (overwritten on line 96)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:138:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:148:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:150:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:175:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:295:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:297:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:428:	EmptyControlStatement:	Empty if statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:453:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:455:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MaliciousFileExecution.java:495:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:90:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:107:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:125:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:184:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:199:	CyclomaticComplexity:	The method 'createWorkspaceContent(WebSession)' has a cyclomatic complexity of 16.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:201:	UnusedAssignment:	The initializer for variable 'user' is never used (overwritten on line 202)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:203:	UnusedAssignment:	The initializer for variable 'password' is never used (overwritten on line 204)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:205:	UnusedAssignment:	The initializer for variable 'tan' is never used (overwritten on line 206)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:351:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:431:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:445:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:495:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:501:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:512:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:532:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:536:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:547:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:570:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:573:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:590:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:601:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:624:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:632:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:643:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:670:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:676:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:684:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:695:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:718:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:723:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:731:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin1.java:742:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:86:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:103:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:121:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:139:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:157:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:196:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:211:	CyclomaticComplexity:	The method 'createWorkspaceContent(WebSession)' has a cyclomatic complexity of 14.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:213:	UnusedAssignment:	The initializer for variable 'user' is never used (overwritten on line 214)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:215:	UnusedAssignment:	The initializer for variable 'password' is never used (overwritten on line 216)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:217:	UnusedAssignment:	The initializer for variable 'tan' is never used (overwritten on line 218)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:219:	UnusedAssignment:	The initializer for variable 'hiddenUser' is never used (overwritten on line 220)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:354:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:426:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:448:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:496:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:502:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:513:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:535:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:543:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:554:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:575:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:579:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:590:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:613:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:616:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:628:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:639:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:664:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:669:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:678:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:689:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:726:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:731:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:739:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:750:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\MultiLevelLogin2.java:785:	UnusedAssignment:	The initializer for variable 'instructions' is never used (overwritten on line 787)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:100:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:210:	UnusedAssignment:	The initializer for variable 'param' is never used (overwritten on lines 234, 236 and 238)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:325:	UnusedAssignment:	The initializer for variable 'param' is never used (overwritten on line 373)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:407:	CyclomaticComplexity:	The method 'makeThirdStep(WebSession)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:410:	UnusedAssignment:	The initializer for variable 'param1' is never used (overwritten on line 460)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:411:	UnusedAssignment:	The initializer for variable 'param2' is never used (overwritten on line 465)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\OffByOne.java:412:	UnusedAssignment:	The initializer for variable 'param3' is never used (overwritten on line 470)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\PasswordStrength.java:150:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\PathBasedAccessControl.java:63:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 19.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\PathBasedAccessControl.java:166:	EmptyControlStatement:	Empty else statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\PathBasedAccessControl.java:186:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\PathBasedAccessControl.java:193:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\Phishing.java:102:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RandomLessonAdapter.java:23:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RandomLessonAdapter.java:57:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ReflectedXSS.java:76:	UnusedAssignment:	The initializer for variable 'quantity' is never used (overwritten on line 118)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ReflectedXSS.java:77:	UnusedAssignment:	The initializer for variable 'total' is never used (overwritten on line 119)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ReflectedXSS.java:198:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\DeleteProfile.java:101:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\DeleteProfile.java:109:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\DeleteProfile.java:125:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\DeleteProfile.java:133:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\DeleteProfile.java:151:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:84:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:87:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:108:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:132:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:135:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\EditProfile.java:156:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:177:	UnusedAssignment:	The initializer for variable 'solutionFileName' is never used (overwritten on line 179)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:186:	UnusedAssignment:	The initializer for variable 'src' is never used (overwritten on lines 190 and 195)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:200:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 19.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:208:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 211 and 215)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:297:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:297:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:307:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:319:	CyclomaticComplexity:	The method 'handleRequest_BACKUP(WebSession)' has a cyclomatic complexity of 22.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:327:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 330 and 334)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:421:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:421:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\RoleBasedAccessControl.java:432:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:129:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:153:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:171:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:195:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:207:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:209:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:232:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\UpdateProfile.java:255:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:59:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on lines 63 and 67)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:92:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:113:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:115:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:136:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:159:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:161:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\RoleBasedAccessControl\ViewProfile.java:182:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:87:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:89:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:106:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:128:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:130:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ListStaff.java:147:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:66:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on line 69)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:129:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:131:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:143:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:164:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:166:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:179:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:203:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:205:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:221:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\Login.java:253:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\SQLInjection.java:175:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\SQLInjection.java:179:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 182 and 186)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\SQLInjection.java:226:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\SQLInjection.java:257:	UnusedAssignment:	The initializer for variable 'src' is never used (overwritten on lines 261 and 266)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\SQLInjection.java:273:	UnusedAssignment:	The initializer for variable 'solutionFileName' is never used (overwritten on line 275)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:56:	UnusedAssignment:	The initializer for variable 'employee' is never used (overwritten on line 75)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:61:	UnusedAssignment:	The initializer for variable 'employeeId' is never used (overwritten on lines 65 and 69)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:106:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:108:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:130:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:155:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:157:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:178:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:187:	CyclomaticComplexity:	The method 'updateLessonStatus(WebSession, Employee)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:215:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SQLInjection\ViewProfile.java:224:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SameOriginPolicyProtection.java:104:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SequentialLessonAdapter.java:86:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:80:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 16.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:230:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:240:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:376:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:432:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:463:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:468:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:476:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:487:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:574:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:588:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:637:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:645:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:656:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:677:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SessionFixation.java:795:	UnusedAssignment:	The initializer for variable 'sid' is never used (overwritten on line 797)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SilentTransactions.java:77:	CloseResource:	Ensure that resources like this PrintWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SilentTransactions.java:99:	CloseResource:	Ensure that resources like this PrintWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SilentTransactions.java:106:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:239:	UnusedAssignment:	The initializer for variable 'operationCount' is never used (overwritten on line 240)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:259:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:263:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:295:	UnusedAssignment:	The initializer for variable 'paramType' is never used (overwritten on line 296)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:313:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:317:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:405:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:406:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:410:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:412:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:415:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SoapRequest.java:415:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:76:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:86:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:88:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:96:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:101:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:131:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlAddData.java:239:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:79:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:89:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:91:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:104:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:109:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:149:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlModifyData.java:258:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:112:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:116:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:118:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:147:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:171:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:185:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:188:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:213:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:253:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:260:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:262:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlNumericInjection.java:347:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:89:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:98:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:100:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:130:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:154:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:163:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:166:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:188:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\SqlStringInjection.java:268:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:74:	UnusedPrivateField:	Avoid unused private fields such as 'STANDARD_QUERY'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:95:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:99:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:107:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:188:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:195:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:200:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:237:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:290:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:297:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:301:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:306:	UnusedAssignment:	The updated value of variable 'i' is never used
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\StoredXss.java:313:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ThreadSafetyProblem.java:76:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ThreadSafetyProblem.java:96:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ThreadSafetyProblem.java:98:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ThreadSafetyProblem.java:116:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ThreadSafetyProblem.java:190:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\TraceXSS.java:76:	UnusedAssignment:	The initializer for variable 'quantity' is never used (overwritten on line 116)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\TraceXSS.java:77:	UnusedAssignment:	The initializer for variable 'total' is never used (overwritten on line 117)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\TraceXSS.java:195:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\UncheckedEmail.java:94:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 10.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\UncheckedEmail.java:140:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\UncheckedEmail.java:171:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\UncheckedEmail.java:220:	UnusedFormalParameter:	Avoid unused method parameters such as 'subject'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:162:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:169:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 13.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:227:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:227:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:252:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:264:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:265:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:269:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:271:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:274:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WSDLScanning.java:274:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WeakAuthenticationCookie.java:141:	CompareObjectsWithEquals:	Use equals() to compare object references.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WeakAuthenticationCookie.java:186:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WeakSessionID.java:131:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WeakSessionID.java:217:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WeakSessionID.java:223:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSAXInjection.java:146:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:191:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:197:	EmptyControlStatement:	Empty if statement
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:215:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:227:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:231:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:235:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:238:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:238:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:246:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\WsSqlInjection.java:264:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\XMLInjection.java:111:	CloseResource:	Ensure that resources like this PrintWriter object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\XMLInjection.java:118:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\XMLInjection.java:188:	UnusedAssignment:	The initializer for variable 'trRewards' is never used (overwritten on line 192)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\XPATHInjection.java:81:	CyclomaticComplexity:	The method 'createContent(WebSession)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\XPATHInjection.java:84:	UnusedAssignment:	The initializer for variable 'nodes' is never used (overwritten on line 145)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ZipBomb.java:87:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ZipBomb.java:111:	UnusedAssignment:	The initializer for variable 'instructions' is never used (overwritten on line 114)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ZipBomb.java:195:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\ZipBomb.java:202:	CloseResource:	Ensure that resources like this ZipFile object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ProductsAdminScreen.java:64:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ProductsAdminScreen.java:66:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ProductsAdminScreen.java:68:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ProductsAdminScreen.java:76:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\RefreshDBScreen.java:90:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\RefreshDBScreen.java:146:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\RefreshDBScreen.java:151:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ReportCardScreen.java:85:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ReportCardScreen.java:85:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ReportCardScreen.java:100:	UnusedFormalParameter:	Avoid unused method parameters such as 's'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ReportCardScreen.java:218:	UnusedAssignment:	The initializer for variable 'tr' is never used (overwritten on line 222)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\SummaryReportCardScreen.java:73:	UnusedAssignment:	The initializer for variable 'selectedUser' is never used (overwritten on lines 86 and 92)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\SummaryReportCardScreen.java:97:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\SummaryReportCardScreen.java:133:	UnusedAssignment:	The initializer for variable 'tr' is never used (overwritten on line 137)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\SummaryReportCardScreen.java:239:	CyclomaticComplexity:	The method 'makeUserSummaryRow(WebSession, String)' has a cyclomatic complexity of 10.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\UserAdminScreen.java:64:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\UserAdminScreen.java:66:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\UserAdminScreen.java:68:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\UserAdminScreen.java:76:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ViewDatabase.java:75:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ViewDatabase.java:80:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ViewDatabase.java:82:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\admin\ViewDatabase.java:92:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\DeleteProfile_i.java:33:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\DeleteProfile_i.java:41:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\EditProfile_i.java:53:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\EditProfile_i.java:56:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\EditProfile_i.java:87:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\RoleBasedAccessControl_i.java:56:	CyclomaticComplexity:	The method 'handleRequest(WebSession)' has a cyclomatic complexity of 20.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\RoleBasedAccessControl_i.java:61:	UnusedAssignment:	The initializer for variable 'requestedActionName' is never used (overwritten on lines 64 and 68)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\RoleBasedAccessControl_i.java:159:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\RoleBasedAccessControl_i.java:159:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\UpdateProfile_i.java:51:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\UpdateProfile_i.java:74:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\UpdateProfile_i.java:100:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\UpdateProfile_i.java:123:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\ViewProfile_i.java:86:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\ViewProfile_i.java:88:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\RoleBasedAccessControl\ViewProfile_i.java:119:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\Login_i.java:54:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\Login_i.java:58:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\Login_i.java:71:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\ViewProfile_i.java:65:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\ViewProfile_i.java:69:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\lessons\instructor\SQLInjection\ViewProfile_i.java:100:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\Course.java:243:	UnusedPrivateMethod:	Avoid unused private methods such as 'getLessons(Category, List)'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\Course.java:329:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\Course.java:347:	CyclomaticComplexity:	The method 'loadResources()' has a cyclomatic complexity of 10.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:53:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:87:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:127:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:175:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:222:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:278:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:306:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:353:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:406:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:453:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:496:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:558:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:655:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:706:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:813:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\CreateDB.java:957:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\DatabaseUtilities.java:63:	CloseResource:	'conn' is reassigned, but the original instance is not closed
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\DatabaseUtilities.java:79:	CloseResource:	Ensure that resources like this Connection object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ErrorScreen.java:103:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:59:	UnusedPrivateField:	Avoid unused private fields such as 'viewedSolution'.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:210:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:213:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:222:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:222:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:352:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:361:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\LessonTracker.java:361:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:43:	CyclomaticComplexity:	The class 'ParameterParser' has a total cyclomatic complexity of 118 (highest 15).
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:106:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:122:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:152:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:186:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:215:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:244:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:273:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:289:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:303:	CyclomaticComplexity:	The method 'getIPParameter(String)' has a cyclomatic complexity of 15.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:346:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:391:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:420:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:490:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:538:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:583:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:599:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:613:	CyclomaticComplexity:	The method 'getSubParameter(String, String)' has a cyclomatic complexity of 12.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:686:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\ParameterParser.java:706:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:70:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:71:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:88:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:88:	CloseResource:	Ensure that resources like this ResultSet object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:92:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:93:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:119:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:140:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:141:	CloseResource:	Ensure that resources like this PreparedStatement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:167:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:183:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserDatabase.java:197:	CloseResource:	Ensure that resources like this Statement object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserTracker.java:126:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserTracker.java:126:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserTracker.java:153:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\UserTracker.java:153:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:68:	CyclomaticComplexity:	The class 'WebSession' has a total cyclomatic complexity of 140 (highest 31).
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:167:	UnusedAssignment:	The field initializer for 'context' is never used (overwritten on line 236)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:201:	UnusedAssignment:	The field initializer for 'showCookies' is never used (overwritten on line 231)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:203:	UnusedAssignment:	The field initializer for 'showParams' is never used (overwritten on line 230)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:205:	UnusedAssignment:	The field initializer for 'showRequest' is never used (overwritten on line 234)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:207:	UnusedAssignment:	The field initializer for 'showSource' is never used (overwritten on line 232)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:209:	UnusedAssignment:	The field initializer for 'showSolution' is never used (overwritten on line 233)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:215:	UnusedAssignment:	The field initializer for 'currentLanguage' is never used (overwritten on line 235)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:327:	UnusedAssignment:	The initializer for variable 'role' is never used (overwritten on lines 329, 331, 333 and 335)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:764:	CyclomaticComplexity:	The method 'update(HttpServletRequest, HttpServletResponse, String)' has a cyclomatic complexity of 31.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:824:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:824:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebSession.java:853:	EmptyCatchBlock:	Avoid empty catch blocks
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebgoatContext.java:130:	AvoidCatchingGenericException:	Avoid catching Exception in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebgoatProperties.java:57:	CloseResource:	Ensure that resources like this FileInputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\session\WebgoatProperties.java:97:	UnusedAssignment:	The initializer for variable 'result' is never used (overwritten on lines 100 and 102)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:94:	CyclomaticComplexity:	The method 'execOptions(String[], String, int, int, boolean)' has a cyclomatic complexity of 27.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:110:	CloseResource:	Ensure that resources like this InputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:111:	CloseResource:	Ensure that resources like this InputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:112:	CloseResource:	Ensure that resources like this OutputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:137:	UnusedAssignment:	The initializer for variable 'c' is never used (overwritten on lines 149 and 193)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:239:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:276:	CyclomaticComplexity:	The method 'execOptions(String, String, int, int, boolean)' has a cyclomatic complexity of 27.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:292:	CloseResource:	Ensure that resources like this InputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:293:	CloseResource:	Ensure that resources like this InputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:294:	CloseResource:	Ensure that resources like this OutputStream object are closed after use
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:319:	UnusedAssignment:	The initializer for variable 'c' is never used (overwritten on lines 331 and 375)
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Exec.java:421:	AvoidCatchingGenericException:	Avoid catching Throwable in try-catch block
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\Interceptor.java:70:	CyclomaticComplexity:	The method 'doFilter(ServletRequest, ServletResponse, FilterChain)' has a cyclomatic complexity of 11.
+C:\projetos\teste\seminario\WebGoat-Legacy\src\main\java\org\owasp\webgoat\util\ThreadWatcher.java:96:	EmptyCatchBlock:	Avoid empty catch blocks

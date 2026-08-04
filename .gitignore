@@ -1,0 +1,9 @@
+# Repositório clonado do alvo de análise (código de terceiros, com licença própria)
+WebGoat-Legacy/
+
+# Distribuição do PMD baixada e descompactada
+pmd-dist-*.zip
+pmd-bin-*/
+
+# Outros artefatos temporários
+_tmp_rulesets/

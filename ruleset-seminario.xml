@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset name="Ruleset do Seminário PMD + CPD"
+    xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 http://pmd.sourceforge.net/ruleset_2_0_0.xsd">
+
+    <description>
+        Ruleset focado nos tópicos do seminário: bugs latentes, código morto,
+        blocos vazios e complexidade ciclomática.
+    </description>
+
+    <!-- Bugs latentes -->
+    <rule ref="category/java/errorprone.xml/EmptyCatchBlock" />
+    <rule ref="category/java/errorprone.xml/CompareObjectsWithEquals" />
+    <rule ref="category/java/errorprone.xml/CloseResource" />
+    <rule ref="category/java/errorprone.xml/AvoidCatchingGenericException" />
+    <rule ref="category/java/errorprone.xml/ImplicitSwitchFallThrough" />
+    <rule ref="category/java/errorprone.xml/OverrideBothEqualsAndHashcode" />
+
+    <!-- Código morto -->
+    <rule ref="category/java/bestpractices.xml/UnusedLocalVariable" />
+    <rule ref="category/java/bestpractices.xml/UnusedPrivateField" />
+    <rule ref="category/java/bestpractices.xml/UnusedPrivateMethod" />
+    <rule ref="category/java/bestpractices.xml/UnusedFormalParameter" />
+    <rule ref="category/java/bestpractices.xml/UnusedAssignment" />
+
+    <!-- Blocos vazios (PMD 7 consolidou EmptyIfStmt/EmptyWhileStmt/EmptyTryBlock/
+         EmptyFinallyBlock/EmptyStatementBlock nesta única regra) -->
+    <rule ref="category/java/codestyle.xml/EmptyControlStatement" />
+
+    <!-- Complexidade -->
+    <rule ref="category/java/design.xml/CyclomaticComplexity">
+        <properties>
+            <property name="methodReportLevel" value="10" />
+        </properties>
+    </rule>
+
+</ruleset>
