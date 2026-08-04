@@ -22,9 +22,14 @@ o **CPD** (Copy-Paste Detector).
 
 > ⚠️ **O código do WebGoat-Legacy nunca foi executado ou compilado neste
 > experimento.** Análise estática opera só sobre o texto-fonte; rodar uma
-> aplicação deliberadamente vulnerável não é necessário nem seguro. O
-> repositório clonado também **não está incluso** aqui (ver `.gitignore`) —
-> é código de terceiros, com licença própria.
+> aplicação deliberadamente vulnerável não é necessário nem seguro.
+>
+> A pasta `WebGoat-Legacy/` (código de terceiros, licença própria da OWASP) e
+> `pmd-bin-7.26.0/` + `pmd-dist-7.26.0-bin.zip` (distribuição binária do PMD)
+> estão incluídas neste repositório por opção explícita — o padrão recomendado
+> para um repositório de resultados é **não** versionar código de terceiros
+> nem binários de ferramentas (aumenta o peso do repo sem necessidade, já que
+> ambos podem ser obtidos a partir dos links oficiais acima).
 
 ## Como reproduzir
 
